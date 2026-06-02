@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head><title>{{ job.title }}</title></head>
+<body>
+  <h1>{{ job.title }}</h1>
+  <p><strong>Company:</strong> {{ job.company }}</p>
+  {% if job.location %}<p><strong>Location:</strong> {{ job.location }}</p>{% endif %}
+  {% if job.description %}<p>{{ job.description }}</p>{% endif %}
+  <p><a href="{% url 'jobs:job_list' %}">Back to listings</a></p>
+</body>
+</html>
